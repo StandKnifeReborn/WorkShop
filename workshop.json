@@ -7,7 +7,13 @@
       "author": "Xolodilbnik",
       "description": "texsrasr",
       "downloadUrl": "https://www.dropbox.com/scl/fi/pqsxo9powa6jzrrzwz5fz/custommaps.zip?rlkey=hh0t4b5ptr4cl55gbpl4w57l2&dl=1",
-      "screenshots": []
+      "screenshots": [
+        "https://raw.githubusercontent.com/StandKnifeReborn/WorkShop/main/AvaTest.png",
+        "https://raw.githubusercontent.com/StandKnifeReborn/WorkShop/main/sc1.png",
+        "https://raw.githubusercontent.com/StandKnifeReborn/WorkShop/main/sc2.png",
+        "https://raw.githubusercontent.com/StandKnifeReborn/WorkShop/main/sc3.png",
+        "https://raw.githubusercontent.com/StandKnifeReborn/WorkShop/main/sc4.png"
+      ]
     }
   ]
 }
